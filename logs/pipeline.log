@@ -1,0 +1,23 @@
+2026-06-06 13:38:07,461 - INFO - Data loaded: 9551 rows, 21 cols
+2026-06-06 13:38:07,541 - INFO - RestaurantPipeline initialized | target: aggregate_rating | model: RandomForestRegressor
+2026-06-06 13:38:07,541 - INFO - Dataset shape: 9551 rows, 21 cols
+2026-06-06 13:38:07,541 - INFO - ========================================
+2026-06-06 13:38:07,542 - INFO - Training started
+2026-06-06 13:38:07,542 - INFO - Preprocessing started
+2026-06-06 13:38:07,542 - INFO - Target column: 'aggregate_rating' | Features: 20 cols
+2026-06-06 13:38:07,543 - INFO - Numeric columns (7): ['restaurant_id', 'country_code', 'longitude', 'latitude', 'average_cost_for_two', 'price_range', 'votes']
+2026-06-06 13:38:07,543 - INFO - Categorical columns (13): ['restaurant_name', 'city', 'address', 'locality', 'locality_verbose', 'cuisines', 'currency', 'has_table_booking', 'has_online_delivery', 'is_delivering_now', 'switch_to_order_menu', 'rating_color', 'rating_text']
+2026-06-06 13:38:07,553 - WARNING - Missing values detected: {'cuisines': 9}
+2026-06-06 13:38:07,553 - INFO - Numeric pipeline built: SimpleImputer(mean) → MinMaxScaler
+2026-06-06 13:38:07,553 - INFO - Categorical pipeline built: SimpleImputer(most_frequent) → OrdinalEncoder
+2026-06-06 13:38:07,553 - INFO - Preprocessing finished
+2026-06-06 13:38:07,553 - INFO - Model algorithm: RandomForestRegressor
+2026-06-06 13:38:14,131 - INFO - Training finished
+2026-06-06 13:38:14,334 - INFO - Train score: 0.9983
+2026-06-06 13:38:14,334 - INFO - ========================================
+2026-06-06 13:38:14,335 - INFO - Predict started
+2026-06-06 13:38:14,335 - INFO - No X provided — predicting on training data
+2026-06-06 13:38:14,522 - INFO - Predictions done | total: 9551
+2026-06-06 13:38:14,522 - INFO - Score started
+2026-06-06 13:38:14,523 - INFO - No X/y provided — scoring on training data
+2026-06-06 13:38:14,710 - INFO - Score result: 0.9983
